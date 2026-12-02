@@ -1001,9 +1001,10 @@ export function generatePortfolioPdf() {
 
   const contactLines = [
     { label: "Full Name:", val: "Hem Jayanth R." },
+    { label: "Phone / Mobile:", val: "+91 97900 02509" },
     { label: "Primary Location:", val: "Hosur, Tamil Nadu / Bengaluru Metropolitan Region, India" },
     { label: "Institution:", val: "Sishya School (Class XII Senior Secondary)" },
-    { label: "Portfolio Web Link:", val: "https://hemjayanth-portfolio.web.app (or custom domain)" },
+    { label: "Portfolio Web Link:", val: "https://hem-jayanth-portfolio.vercel.app" },
     { label: "Disciplines for Consideration:", val: "Fashion Runway | Martial Arts & Kata | Athletics & Basketball | Leadership" }
   ];
 

@@ -50,29 +50,29 @@ export default function Navbar({ onDownloadPdf }) {
           : 'bg-gradient-to-b from-black/80 to-transparent py-5'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
         {/* Monogram Brand */}
-        <a href="#home" className="group flex items-center gap-2.5">
-          <span className="w-8 h-8 rounded-full border border-gold-500/60 flex items-center justify-center font-serif text-gold-400 font-bold text-xs tracking-widest bg-gold-500/10 group-hover:bg-gold-500 group-hover:text-black transition-all duration-300">
+        <a href="#home" className="group flex items-center gap-2.5 flex-shrink-0">
+          <span className="w-8 h-8 rounded-full border border-gold-500/60 flex items-center justify-center font-serif text-gold-400 font-bold text-xs tracking-widest bg-gold-500/10 group-hover:bg-gold-500 group-hover:text-black transition-all duration-300 flex-shrink-0">
             HJ
           </span>
-          <div>
-            <span className="font-serif text-lg sm:text-xl font-bold tracking-wider text-white group-hover:text-gold-300 transition-colors">
+          <div className="whitespace-nowrap">
+            <span className="font-serif text-base sm:text-lg font-bold tracking-wider text-white group-hover:text-gold-300 transition-colors whitespace-nowrap">
               HEM JAYANTH R.
             </span>
-            <span className="block text-[10px] uppercase tracking-widest text-zinc-400 font-sans">
+            <span className="block text-[10px] uppercase tracking-widest text-zinc-400 font-sans whitespace-nowrap">
               Personal Portfolio
             </span>
           </div>
         </a>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden lg:flex items-center gap-6 xl:gap-8 text-xs uppercase tracking-widest text-zinc-300 font-medium">
+        <nav className="hidden xl:flex items-center gap-5 2xl:gap-6 text-[11px] uppercase tracking-[0.12em] text-zinc-300 font-medium">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="hover:text-gold-400 transition-colors duration-200 py-1 border-b border-transparent hover:border-gold-500/50"
+              className="whitespace-nowrap hover:text-gold-400 transition-colors duration-200 py-1 border-b border-transparent hover:border-gold-500/50"
             >
               {link.name}
             </a>
@@ -80,29 +80,29 @@ export default function Navbar({ onDownloadPdf }) {
         </nav>
 
         {/* Action Button: Download Portfolio */}
-        <div className="hidden sm:flex items-center gap-3">
+        <div className="hidden sm:flex items-center gap-3 flex-shrink-0">
           <button
             onClick={handleDownload}
-            className="group relative inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-black bg-gradient-to-r from-[#e5d1ad] via-[#d4af37] to-[#b38f2e] hover:from-white hover:to-gold-300 rounded-full shadow-md hover:shadow-gold-500/20 transition-all duration-300 transform hover:-translate-y-0.5"
+            className="group relative inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-black bg-gradient-to-r from-[#e5d1ad] via-[#d4af37] to-[#b38f2e] hover:from-white hover:to-gold-300 rounded-full shadow-md hover:shadow-gold-500/20 transition-all duration-300 transform hover:-translate-y-0.5 whitespace-nowrap flex-shrink-0"
           >
-            <Download className="w-3.5 h-3.5 transition-transform group-hover:translate-y-0.5" />
+            <Download className="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover:translate-y-0.5" />
             <span>Download PDF</span>
           </button>
         </div>
 
-        {/* Mobile Hamburger Toggle */}
+        {/* Mobile / Tablet Hamburger Toggle */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="lg:hidden p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/5 transition-colors"
+          className="xl:hidden p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/5 transition-colors flex-shrink-0"
           aria-label="Toggle Navigation"
         >
           {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
       </div>
 
-      {/* Mobile Drawer */}
+      {/* Mobile / Tablet Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#111115] border-b border-white/10 px-4 pt-3 pb-6 space-y-3">
+        <div className="xl:hidden bg-[#111115] border-b border-white/10 px-4 pt-3 pb-6 space-y-3">
           {navLinks.map((link) => (
             <a
               key={link.name}

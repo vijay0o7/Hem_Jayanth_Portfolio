@@ -8,7 +8,11 @@ export default function Contact({ data, onDownloadPdf }) {
     const saved = localStorage.getItem('hem_contact_info');
     if (saved) {
       try {
-        return JSON.parse(saved);
+        const parsed = JSON.parse(saved);
+        if (!parsed.phone || parsed.phone === '+91 98XXX XXXXX') {
+          parsed.phone = data.personal.phone;
+        }
+        return parsed;
       } catch (e) {
         return data.personal;
       }
@@ -207,7 +211,9 @@ export default function Contact({ data, onDownloadPdf }) {
                         className="w-full mt-1 px-2 py-1 bg-black/60 border border-gold-500/40 rounded text-xs text-white"
                       />
                     ) : (
-                      <span className="text-zinc-300 font-mono text-xs">{contactInfo.phone}</span>
+                      <a href={`tel:${contactInfo.phone.replace(/\s+/g, '')}`} className="text-gold-400 hover:text-gold-300 transition-colors font-mono text-xs">
+                        {contactInfo.phone}
+                      </a>
                     )}
                   </div>
                 </div>

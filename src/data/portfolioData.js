@@ -6,7 +6,7 @@ export const portfolioData = {
     status: "Open for Admissions, Modeling Agency Representation, Academy & Collegiate Opportunities",
     location: "Hosur, Tamil Nadu / Bengaluru Metropolitan Region, India",
     email: "hemjayanth.r@example.com", // Verified placeholder / editable
-    phone: "+91 98XXX XXXXX", // Masked placeholder / editable
+    phone: "+91 97900 02509",
     instagram: "https://instagram.com",
     linkedin: "https://linkedin.com",
     bio: [
