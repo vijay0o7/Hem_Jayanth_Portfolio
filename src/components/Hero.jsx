@@ -130,39 +130,39 @@ export default function Hero({ data, onDownloadPdf }) {
               <div className="relative rounded-2xl overflow-hidden border border-white/15 bg-[#141418] shadow-2xl group">
                 <img
                   src="/assets/profile/profile-hero.jpg"
-                  alt="Hem Jayanth R. - Athletic concentration in precision sports"
-                  className="w-full h-[460px] sm:h-[520px] object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                  alt="Hem Jayanth R. - Official Portrait"
+                  className="w-full h-[460px] sm:h-[500px] object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
 
                 {/* Gradient Overlay for bottom caption */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/15 to-transparent pointer-events-none" />
 
                 {/* Floating Caption inside frame */}
-                <div className="absolute bottom-0 left-0 right-0 p-5 space-y-1">
+                <div className="absolute bottom-0 left-0 right-0 p-5 pb-7 space-y-1">
                   <div className="flex items-center justify-between">
                     <span className="text-[11px] font-mono uppercase tracking-widest text-gold-400 font-semibold">
                       Featured Profile
                     </span>
-                    <span className="text-[10px] text-zinc-400 bg-white/10 px-2 py-0.5 rounded">
-                      Precision & Poise
+                    <span className="text-[10px] text-zinc-300 bg-white/10 px-2 py-0.5 rounded">
+                      Poise & Discipline
                     </span>
                   </div>
                   <p className="text-white font-serif text-lg font-bold">
                     Hem Jayanth R.
                   </p>
-                  <p className="text-xs text-zinc-300">
-                    High-focus precision athlete and runway talent representing Sishya School.
+                  <p className="text-xs text-zinc-300 max-w-[260px] sm:max-w-[280px]">
+                    Versatile student-athlete, martial arts medalist, and runway talent representing Sishya School.
                   </p>
                 </div>
               </div>
 
               {/* Secondary Floating Feature Card */}
-              <div className="absolute -bottom-6 -left-6 hidden sm:flex items-center gap-3 p-3.5 rounded-xl bg-[#1a1a20]/95 border border-gold-500/30 backdrop-blur-md shadow-xl max-w-xs">
+              <div className="absolute -bottom-6 -right-4 hidden sm:flex items-center gap-3 p-3.5 rounded-xl bg-[#1a1a20]/95 border border-gold-500/30 backdrop-blur-md shadow-xl max-w-xs z-20">
                 <div className="w-12 h-12 rounded-lg overflow-hidden flex-shrink-0 border border-white/20">
                   <img
                     src="/assets/fashion/jfw-runway-hugo-boss.jpg"
                     alt="Fashion runway showcase"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top"
                   />
                 </div>
                 <div>

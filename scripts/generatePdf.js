@@ -93,14 +93,14 @@ export function generatePortfolioPdf() {
   doc.setTextColor(215, 215, 220);
   doc.text('"An individual driven by creativity, discipline and continuous growth."', 105, 62, { align: 'center' });
 
-  // Hero Photograph
+  // Hero Photograph (1243 x 1266 -> preserve ~1:1 aspect ratio)
   const heroImg = b64('public/assets/profile/profile-hero.jpg');
   if (heroImg) {
     // Gold frame behind photo
     doc.setDrawColor(...gold);
     doc.setLineWidth(0.5);
-    doc.rect(59, 74, 92, 107);
-    doc.addImage(heroImg, 'JPEG', 60, 75, 90, 105);
+    doc.rect(54, 74, 102, 104);
+    doc.addImage(heroImg, 'JPEG', 55, 75, 100, 102);
   }
 
   // Pillars / Badges on cover
